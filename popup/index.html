@@ -38,6 +38,24 @@
         font-weight: 600;
       }
 
+      /* 广告栏样式 */
+      .ad-banner {
+        display: block;
+        text-align: center;
+        padding: 8px 12px;
+        background: linear-gradient(135deg, #ff6b35, #f7c948);
+        color: #fff;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        letter-spacing: 0.5px;
+        transition: opacity 0.2s;
+      }
+
+      .ad-banner:hover {
+        opacity: 0.9;
+      }
+
       /* 选项卡样式 */
       .tab-container {
         display: flex;
@@ -702,6 +720,11 @@
         <div class="tab active" data-tab="free">免费版</div>
         <div class="tab" data-tab="ai">AI版</div>
       </div>
+
+      <!-- 广告栏 -->
+      <a href="https://www.keekuu.com" target="_blank" class="ad-banner">
+        精品外贸&跨境资源 - keekuu.com
+      </a>
 
       <!-- 免费版内容 -->
       <div class="tab-content active" id="free-tab">
